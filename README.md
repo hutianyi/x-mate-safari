@@ -12,15 +12,21 @@ An unofficial Safari port of [X Mate](https://github.com/alixaprodev/x_mate), th
 - Runs only on `x.com` and `twitter.com`.
 - Makes no network requests and includes no analytics.
 
-The rules use X's `data-testid` DOM markers. If X changes its page structure, the selectors may need to be updated.
+For the home timeline, the extension filters explicitly marked promotions from
+the responses X already requests. It also hides ad cards rendered by the new
+X web app and retains the original rules for the older layout. If you turn
+blocking off, refresh X to restore posts removed from a response.
 
 ## Requirements
 
 - macOS 15.4 or later.
-- Safari with Web Extension support.
-- Xcode. This project was built and tested with Xcode 26.6 on Apple Silicon.
+- Safari 18.4 or later.
+- Xcode. Version 1.1 was built with Xcode 27.2 and tested on Apple Silicon.
 
 ## Build and install
+
+GitHub releases include the source. Build with your own development signing
+team to install and use the extension on your Mac.
 
 1. Clone this repository.
 2. Open `X Mate Safari.xcodeproj` in Xcode.

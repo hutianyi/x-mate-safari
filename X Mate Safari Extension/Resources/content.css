@@ -22,6 +22,15 @@ html[data-xmate="on"] div[data-testid="cellInnerDiv"][data-xmate-ad] {
   display: none !important;
 }
 
+/* Keep a measurable row for X's virtualized list. Zero-height rows can
+   interfere with the list's scroll measurements. */
+html[data-xmate="on"] li[data-index][data-xmate-web-ad] {
+  height: 1px !important;
+  min-height: 1px !important;
+  overflow: hidden !important;
+  visibility: hidden !important;
+}
+
 /* Sidebar "Who to follow" ad slot (Google Ad Manager / SSP banner). */
 html[data-xmate="on"] [data-testid="whoToFollowSspAd"] {
   display: none !important;

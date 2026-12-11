@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		6E481748B5C347C6A6608732 /* timeline-filter.js in Resources */ = {isa = PBXBuildFile; fileRef = 2DAACA34D3794452B412A1E4 /* timeline-filter.js */; };
 		918DA7A730354DD300BEE076 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 918DA7A630354DD300BEE076 /* AppDelegate.swift */; };
 		918DA7AB30354DD300BEE076 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 918DA7A930354DD300BEE076 /* Main.html */; };
 		918DA7AD30354DD300BEE076 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 918DA7AC30354DD300BEE076 /* Icon.png */; };
@@ -53,6 +54,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		2DAACA34D3794452B412A1E4 /* timeline-filter.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = "timeline-filter.js"; path = "Resources/timeline-filter.js"; sourceTree = "<group>"; };
 		918DA7A330354DD300BEE076 /* X Mate Safari.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "X Mate Safari.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		918DA7A630354DD300BEE076 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		918DA7AA30354DD300BEE076 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
@@ -159,6 +161,7 @@
 				918DA7D630354DD400BEE076 /* manifest.json */,
 				918DA7D730354DD400BEE076 /* popup.css */,
 				918DA7D830354DD400BEE076 /* content.js */,
+				2DAACA34D3794452B412A1E4 /* timeline-filter.js */,
 			);
 			name = Resources;
 			path = "X Mate Safari Extension";
@@ -270,6 +273,7 @@
 				918DA7E030354DD400BEE076 /* popup.css in Resources */,
 				918DA7DE30354DD400BEE076 /* icons in Resources */,
 				918DA7E130354DD400BEE076 /* content.js in Resources */,
+				6E481748B5C347C6A6608732 /* timeline-filter.js in Resources */,
 				918DA7D930354DD400BEE076 /* popup.js in Resources */,
 				918DA7DA30354DD400BEE076 /* content.css in Resources */,
 			);
@@ -447,7 +451,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 5;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
@@ -461,7 +465,7 @@
 					"@executable_path/../../../../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 15.4;
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -481,7 +485,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 5;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
@@ -495,7 +499,7 @@
 					"@executable_path/../../../../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 15.4;
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -518,7 +522,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 5;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
@@ -533,7 +537,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -559,7 +563,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 5;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
@@ -574,7 +578,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,

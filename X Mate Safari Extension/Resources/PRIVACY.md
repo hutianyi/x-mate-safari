@@ -2,8 +2,8 @@
 
 X Mate for Safari does not collect, transmit, sell, or share any user data.
 
-- All the extension does is hide ad elements on x.com / twitter.com using
-  local CSS rules and a content script.
+- The extension hides ad elements on x.com / twitter.com using local CSS and
+  scripts, and filters promotions in home-timeline responses already requested by X.
 - The only data it stores is a single on/off preference and a local counter
   of how many ads were hidden, kept entirely on-device via
   `chrome.storage.local`.
@@ -16,5 +16,5 @@ X Mate for Safari does not collect, transmit, sell, or share any user data.
 ## Permissions used
 
 - `storage` — stores the on/off toggle and the local ad-blocked counter.
-- Host access to `x.com` / `twitter.com` — required to run the content
-  script that hides ad elements on those sites. No other sites are accessed.
+- Host access to `x.com` / `twitter.com` — required to run the scripts that
+  hide ads on those sites. No other sites are accessed.

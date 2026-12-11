@@ -18,4 +18,6 @@ The following parts are derived from the original project:
 
 Tianyi Hu created the Safari port, including the Xcode host app, Safari Web Extension target, manifest compatibility settings, bundle-identifier fixes, build documentation, and local installation workflow.
 
+The Safari timeline update references the ad metadata supported by [XPilot 2.0.0](https://chromewebstore.google.com/detail/xpilot/knmbphanfjenpobhkfgphccbmgifihke), the successor to X Mate by alixaprodev.
+
 The full MIT license is available in [LICENSE](LICENSE). This port is unofficial and is not endorsed by alixaprodev, X Corp., or Apple.
