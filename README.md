@@ -1,65 +1,42 @@
 # X Mate for Safari
 
-An unofficial Safari port of [X Mate](https://github.com/alixaprodev/x_mate), the open-source X/Twitter ad blocker created by [alixaprodev](https://github.com/alixaprodev).
+Hide promoted posts and ad cards on X (formerly Twitter) in macOS Safari. This is an unofficial Safari port of the MIT-licensed [X Mate by alixaprodev](https://github.com/alixaprodev/x_mate).
 
-> **Attribution:** The ad-detection logic, popup UI, icons, and original browser-extension code come from X Mate by alixaprodev. The original project is licensed under the MIT License. This repository adds the Safari Web Extension packaging and Safari compatibility work by Tianyi Hu.
+[Source release](https://github.com/hutianyi/x-mate-safari/releases/latest) · [Changelog](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Attribution](NOTICE.md) · [中文说明](#中文说明)
 
-## What it does
+## What it blocks
 
-- Hides promoted posts in the X timeline.
-- Hides X sidebar ad slots and common Google ad iframes on X.
-- Stores only an on/off preference and a local blocked-ad counter.
-- Runs only on `x.com` and `twitter.com`.
-- Makes no network requests and includes no analytics.
+- Promoted posts and display or video ad cards on the X home timeline.
+- X sidebar ad slots and common Google ad iframes on X.
+- Explicitly marked promotions in home-timeline responses that X already requests. Local page rules also hide ad cards that have already rendered and cover the older X layout.
 
-For the home timeline, the extension filters explicitly marked promotions from
-the responses X already requests. It also hides ad cards rendered by the new
-X web app and retains the original rules for the older layout. If you turn
-blocking off, refresh X to restore posts removed from a response.
-
-## Requirements
-
-- macOS 15.4 or later.
-- Safari 18.4 or later.
-- Xcode. Version 1.1 was built with Xcode 27.2 and tested on Apple Silicon.
+The extension runs on `x.com` and `twitter.com`. It stores an on/off preference and a blocked-ad counter locally. It makes no network requests of its own and includes no analytics. See the [privacy policy](PRIVACY.md).
 
 ## Build and install
 
-GitHub releases include the source. Build with your own development signing
-team to install and use the extension on your Mac.
+You need **macOS 15.4+**, **Safari 18.4+**, and **Xcode**. The v1.1 source was built with Xcode 27.2 on Apple Silicon.
 
-1. Clone this repository.
-2. Open `X Mate Safari.xcodeproj` in Xcode.
-3. Select both the `X Mate Safari` and `X Mate Safari Extension` targets.
-4. In **Signing & Capabilities**, select your own development team. Change the bundle identifiers if Xcode reports that they are unavailable.
-5. Select the `X Mate Safari` scheme and run it on **My Mac**.
-6. Open **Safari > Settings > Extensions** and enable **X Mate for Safari — Ad Blocker for X**.
-7. Allow website access only for `x.com` and `twitter.com`, then refresh X.
+1. Download and unzip the source from [GitHub Releases](https://github.com/hutianyi/x-mate-safari/releases/latest), or clone the repository.
+2. Open [X Mate Safari.xcodeproj](X%20Mate%20Safari.xcodeproj/). Under **Signing & Capabilities**, select your development team for both `X Mate Safari` and `X Mate Safari Extension`. Change the bundle identifiers if Xcode reports a conflict.
+3. Choose the **X Mate Safari** scheme and **My Mac**, then run the containing app.
+4. In **Safari → Settings → Extensions**, enable **X Mate for Safari — Ad Blocker for X**. Allow access to `x.com` and `twitter.com`, then refresh X.
 
-The containing macOS app only installs the Safari extension; it does not need to remain open.
+After Safari enables the extension, you can close the containing app. The release provides source for a local build.
 
-## Project structure
+## Use and limitations
 
-- `X Mate Safari Extension/Resources/` — the original web-extension resources plus Safari manifest compatibility settings.
-- `X Mate Safari Extension/` — the Safari Web Extension handler.
-- `X Mate Safari/` — the containing macOS app generated with Apple's Safari Web Extension packager.
+Use the extension popup to toggle blocking and view the counter. After turning blocking off, refresh X to reload posts that were filtered out of the timeline response. Detection depends on X's promotion markers and layout, so changes to X can affect coverage.
 
-## Changes from the original project
+## Source and credits
 
-- Packaged the Manifest V3 extension as a macOS Safari Web Extension.
-- Added explicit Safari host permissions for `x.com` and `twitter.com`.
-- Added Safari version compatibility metadata.
-- Added and aligned the macOS app and extension bundle identifiers.
-- Added an Xcode host project and Safari installation flow.
+- [Extension resources](X%20Mate%20Safari%20Extension/Resources/) contain the upstream extension code and the Safari adaptations.
+- [Safari host app](X%20Mate%20Safari/) contains the macOS app used to register the extension.
+- [NOTICE](NOTICE.md) describes the Safari port, the upstream code, and the XPilot reference.
 
-See [NOTICE.md](NOTICE.md) for detailed attribution.
+The ad-detection logic, popup UI, icons, and original browser-extension code come from X Mate by alixaprodev. Tianyi Hu created the Safari packaging and compatibility changes. The [MIT license](LICENSE) preserves the original copyright and permission notice. This is an independent project with no affiliation with or endorsement from X Corp., Apple, or the original author.
+
+[YouTube Subtitle Extraction](https://github.com/hutianyi/YouTube-Subtitle-Extraction-Safari-Extension) is a separate Safari extension for copying YouTube transcripts.
 
 ## 中文说明
 
-这是 [alixaprodev/x_mate](https://github.com/alixaprodev/x_mate) 的非官方 Safari 移植版。原项目的广告识别逻辑、弹窗界面、图标和浏览器扩展代码由 alixaprodev 创作，并采用 MIT 许可证。本仓库由 Tianyi Hu 完成 Safari Web Extension 转换与兼容性修改。
-
-## License
-
-MIT. The original copyright and permission notice are preserved in [LICENSE](LICENSE).
-
-This project is not affiliated with or endorsed by X Corp., Apple, or the original X Mate author.
+这是 alixaprodev 的 X Mate 广告拦截扩展的非官方 Safari 移植版，可隐藏 X 时间轴中的推广帖和广告卡片。需要 macOS 15.4、Safari 18.4 或更高版本。请下载源码，用自己的开发团队在 Xcode 中签名运行，再到 Safari 设置启用并允许访问 X。关闭拦截后刷新 X，即可重新加载被过滤的帖子。原项目和移植署名见 [NOTICE](NOTICE.md)。
